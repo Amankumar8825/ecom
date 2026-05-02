@@ -1,1 +1,8 @@
 rootProject.name = 'ecom'
+
+include 'common'
+include 'auth'
+include 'product'
+include 'cart'
+include 'order'
+include 'app'
